@@ -77,7 +77,7 @@ Autonomous multi-agent swarms lack formal epistemic truth maintenance. When inte
 ## Installation
 
 ```bash
-pip install agent-epistemic-verifier
+pip install "git+https://github.com/devsoniclk/agent-epistemic-verifier.git"
 ```
 
 Or install from source with development tools:
