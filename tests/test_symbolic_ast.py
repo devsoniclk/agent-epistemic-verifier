@@ -33,7 +33,7 @@ def test_regex_matching_function():
     context = {"email": "security@corp.io", "url": "https://api.gateway.internal/v1"}
 
     assert evaluator.evaluate("matches('^https://', url)", context) is True
-    assert evaluator.evaluate(r"matches('^[a-zA-Z0-9_.+-]+@[a-zA-Z0-9-]+\.[a-zA-Z0-9-.]+$', email)", context) is True
+    assert evaluator.evaluate(r"matches(r'^[a-zA-Z0-9_.+-]+@[a-zA-Z0-9-]+\.[a-zA-Z0-9-.]+$', email)", context) is True
 
 
 def test_unsafe_expression_blocked():
